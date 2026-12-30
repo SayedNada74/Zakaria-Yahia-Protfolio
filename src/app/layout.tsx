@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import { cookies } from "next/headers";
+import { Analytics } from "@vercel/analytics/next";
 import "@fontsource/syne/400.css";
 import "@fontsource/syne/500.css";
 import "@fontsource/syne/600.css";
@@ -174,6 +175,7 @@ export default async function RootLayout({
         <AppProvider initialLang={initialLang} initialTheme={initialTheme}>
           {children}
         </AppProvider>
+        <Analytics />
       </body>
     </html>
   );
