@@ -78,7 +78,11 @@ export function ContactModal({
           <div className="flex items-center gap-3">
             <BrandLogo variant="badge" className="h-10 px-2.5" />
             <div>
-              <p className="text-[11px] font-mono uppercase tracking-widest text-[#d94e28] dark:text-[#e85d35]">
+              <p
+                className={`text-[11px] font-semibold text-[#d94e28] dark:text-[#e85d35] ${
+                  lang === "en" ? "uppercase tracking-widest" : ""
+                }`}
+              >
                 {lang === "en" ? "DIRECT BOOKING" : "التواصل والحجز"}
               </p>
               <h3
@@ -117,7 +121,7 @@ export function ContactModal({
               <MessageCircle className="w-4 h-4" />
               <span>
                 {lang === "en" ? "WhatsApp" : "واتساب"}{" "}
-                <span dir="ltr" className="font-mono text-xs opacity-90">
+                <span dir="ltr" className="text-xs opacity-90">
                   {PROFILE.whatsappNumber}
                 </span>
               </span>
@@ -135,7 +139,7 @@ export function ContactModal({
               <Instagram className="w-4 h-4 text-[#d94e28]" />
               <span>
                 {lang === "en" ? "Instagram" : "إنستجرام"}{" "}
-                <span dir="ltr" className="font-mono text-xs opacity-80">
+                <span dir="ltr" className="text-xs opacity-80">
                   {PROFILE.handle}
                 </span>
               </span>
@@ -153,7 +157,7 @@ export function ContactModal({
               <Music2 className="w-4 h-4 text-[#d94e28]" />
               <span>
                 {lang === "en" ? "TikTok" : "تيك توك"}{" "}
-                <span dir="ltr" className="font-mono text-xs opacity-80">
+                <span dir="ltr" className="text-xs opacity-80">
                   {PROFILE.tiktokHandle}
                 </span>
               </span>
@@ -171,8 +175,8 @@ export function ContactModal({
               <Tv className="w-4 h-4 text-[#1e40af] dark:text-[#6085f7]" />
               <span>
                 {lang === "en"
-                  ? "Tahya Misr TV (Press)"
-                  : "صفحة تليفزيون تحيا مصر"}
+                  ? "Tahya Misr Website (Press)"
+                  : "صفحة موقع تحيا مصر"}
               </span>
             </span>
             <ArrowUpRight className="w-4 h-4" />
@@ -181,7 +185,7 @@ export function ContactModal({
           <button
             type="button"
             onClick={copyEmail}
-            className="w-full h-11 px-4 rounded-lg bg-[#faf8f4] dark:bg-[#0b0b0c] border border-[#121110]/20 dark:border-white/20 text-xs font-mono flex items-center justify-between cursor-pointer hover:border-[#d94e28]"
+            className="w-full h-11 px-4 rounded-lg bg-[#faf8f4] dark:bg-[#0b0b0c] border border-[#121110]/20 dark:border-white/20 text-xs font-medium flex items-center justify-between cursor-pointer hover:border-[#d94e28]"
           >
             <span className="flex items-center gap-2 truncate">
               <Mail className="w-3.5 h-3.5 text-[#d94e28] shrink-0" />
@@ -286,7 +290,11 @@ export function BookingFooter({ onOpenContact }: { onOpenContact: () => void }) 
             {/* Left Statement Block */}
             <div className="lg:col-span-7 bg-[#e8e2d7] dark:bg-[#121110] text-[#121110] dark:text-[#f2efe9] p-6 sm:p-10 lg:p-12 flex flex-col justify-between space-y-6 sm:space-y-8 transition-colors">
               <div className="space-y-4">
-                <span className="inline-block px-3 py-1 rounded bg-[#d94e28] text-white text-[11px] font-mono uppercase tracking-widest">
+                <span
+                  className={`inline-block px-3 py-1 rounded bg-[#d94e28] text-white text-[11px] font-semibold ${
+                    lang === "en" ? "uppercase tracking-widest" : ""
+                  }`}
+                >
                   {lang === "en" ? "OPEN FOR COMMISSIONS" : "متاح للحجز والمشاريع"}
                 </span>
                 <h2
@@ -323,7 +331,11 @@ export function BookingFooter({ onOpenContact }: { onOpenContact: () => void }) 
             <div className="lg:col-span-5 bg-[#faf8f4] dark:bg-[#141416] p-6 sm:p-10 flex flex-col justify-between space-y-6 border-t-2 lg:border-t-0 lg:border-s-2 border-[#121110] dark:border-white/20">
               <div className="flex items-center justify-between gap-3">
                 <div className="space-y-1">
-                  <p className="text-[11px] font-mono uppercase tracking-widest opacity-65">
+                  <p
+                    className={`text-[11px] font-medium opacity-65 ${
+                      lang === "en" ? "uppercase tracking-widest" : ""
+                    }`}
+                  >
                     {lang === "en" ? "DIRECT CHANNELS" : "قنوات التواصل المباشر"}
                   </p>
                   <h3 className="text-lg font-bold">
@@ -382,7 +394,7 @@ export function BookingFooter({ onOpenContact }: { onOpenContact: () => void }) 
                   <span className="flex items-center gap-2.5">
                     <Tv className="w-4 h-4 text-[#1e40af] dark:text-[#6085f7]" />
                     <span>
-                      {lang === "en" ? "Tahya Misr TV" : "تليفزيون تحيا مصر"}
+                      {lang === "en" ? "Tahya Misr Website" : "موقع تحيا مصر"}
                     </span>
                   </span>
                   <ArrowUpRight className="w-4 h-4" />
@@ -391,7 +403,7 @@ export function BookingFooter({ onOpenContact }: { onOpenContact: () => void }) 
                 <button
                   type="button"
                   onClick={copyEmail}
-                  className="w-full h-11 px-4 rounded-lg border border-[#121110]/20 dark:border-white/20 text-xs font-mono flex items-center justify-between cursor-pointer hover:border-[#d94e28]"
+                  className="w-full h-11 px-4 rounded-lg border border-[#121110]/20 dark:border-white/20 text-xs font-medium flex items-center justify-between cursor-pointer hover:border-[#d94e28]"
                 >
                   <span className="flex items-center gap-2 truncate">
                     <Mail className="w-3.5 h-3.5 text-[#d94e28] shrink-0" />
@@ -419,7 +431,7 @@ export function BookingFooter({ onOpenContact }: { onOpenContact: () => void }) 
 
       <footer className="border-t border-[#121110]/15 dark:border-white/15 py-10">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 items-center gap-6 text-xs">
-          <div className="font-mono font-semibold opacity-80 text-center md:text-start">
+          <div className="font-semibold opacity-80 text-center md:text-start">
             © 2026 {PROFILE.name[lang]} · <span dir="ltr">{PROFILE.handle}</span>
           </div>
 
@@ -470,7 +482,7 @@ export function BookingFooter({ onOpenContact }: { onOpenContact: () => void }) 
               rel="noopener noreferrer"
               className="editorial-link font-bold"
             >
-              {lang === "en" ? "Tahya Misr TV" : "تليفزيون تحيا مصر"}
+              {lang === "en" ? "Tahya Misr Website" : "موقع تحيا مصر"}
             </a>
           </div>
         </div>

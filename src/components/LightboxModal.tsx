@@ -91,11 +91,11 @@ export function LightboxModal({
         className="flex items-center justify-between text-[#f2efe9] pb-3"
         onClick={(e) => e.stopPropagation()}
       >
-        <div className="flex items-center gap-3 text-xs font-mono">
-          <span className="px-3 py-1 rounded-md bg-white/10 border border-white/15">
+        <div className="flex items-center gap-3 text-xs">
+          <span className="px-3 py-1 rounded-md bg-white/10 border border-white/15 font-mono">
             NO. {frame.frameNumber} / {String(frames.length).padStart(2, "0")}
           </span>
-          <span className="hidden sm:inline opacity-75">{frame.device}</span>
+          <span className="hidden sm:inline opacity-75 font-medium">{frame.device}</span>
         </div>
 
         <button
@@ -175,9 +175,9 @@ export function LightboxModal({
               <Smartphone className="w-4 h-4 text-[#e85d35] shrink-0" />
               <span>{frame.device}</span>
             </div>
-            <div className="flex items-center gap-2.5 font-mono text-[#c2bdb3]">
+            <div className="flex items-center gap-2.5 font-medium text-[#c2bdb3]">
               <Camera className="w-4 h-4 text-[#e85d35] shrink-0" />
-              <span>{frame.exif}</span>
+              <span dir="ltr">{frame.exif}</span>
             </div>
           </div>
 

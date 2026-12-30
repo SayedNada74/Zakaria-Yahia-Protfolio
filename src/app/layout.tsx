@@ -42,7 +42,7 @@ export const metadata: Metadata = {
     template: "%s | Zakaria Yahia",
   },
   description:
-    "Portfolio of Zakaria Yahia — Egyptian mobile street photographer, event documentarian, brand camera lab creator (OPPO, vivo, realme), and video journalist at Tahya Misr TV.",
+    "Portfolio of Zakaria Yahia — Egyptian mobile street photographer, event documentarian, brand camera lab creator (OPPO, vivo, realme), and video journalist at Tahya Misr Website.",
   keywords: [
     "Zakaria Yahia",
     "زكريا يحيى",
@@ -52,7 +52,7 @@ export const metadata: Metadata = {
     "vivo The Moment Silver Prize",
     "OPPO Reno 15 Pro 5G",
     "Phlog",
-    "Tahya Misr TV",
+    "Tahya Misr Website",
   ],
   authors: [{ name: "Zakaria Yahia", url: PROFILE.instagramUrl }],
   openGraph: {

@@ -52,14 +52,14 @@ function SeriesShowcaseCard({
       }`}
     >
       {/* Top Series Header */}
-      <div className="px-5 py-3.5 border-b border-[#121110]/12 dark:border-white/12 flex items-center justify-between gap-2 text-[11px] font-mono">
+      <div className="px-5 py-3.5 border-b border-[#121110]/12 dark:border-white/12 flex items-center justify-between gap-2 text-[11px] font-semibold">
         <span className="flex items-center gap-2 font-bold text-[#d94e28] dark:text-[#e85d35]">
-          <span>{series.index}</span>
+          <span className="font-mono">{series.index}</span>
           <span>·</span>
           <span className="truncate">{series.badge[lang]}</span>
         </span>
         {total > 1 && (
-          <span className="px-2 py-0.5 rounded bg-[#e8e2d7] text-[#121110] dark:bg-white/15 dark:text-[#f2efe9] text-[10px]">
+          <span className="px-2 py-0.5 rounded bg-[#e8e2d7] text-[#121110] dark:bg-white/15 dark:text-[#f2efe9] text-[10px] font-mono">
             {String(activeIdx + 1).padStart(2, "0")} / {String(total).padStart(2, "0")}
           </span>
         )}
@@ -171,8 +171,10 @@ function SeriesShowcaseCard({
           >
             {series.title[lang]}
           </h3>
-          <p className="text-xs font-mono text-[#1e40af] dark:text-[#6085f7]">
-            {currentFrame.title[lang]} · {currentFrame.exif}
+          <p className="text-xs font-semibold text-[#1e40af] dark:text-[#6085f7] flex flex-wrap items-center gap-x-1.5 gap-y-0.5">
+            <span>{currentFrame.title[lang]}</span>
+            <span aria-hidden="true">·</span>
+            <span dir="ltr">{currentFrame.exif}</span>
           </p>
           <p className="text-xs sm:text-sm text-[#43403b] dark:text-[#c2bdb3] leading-relaxed">
             {series.summary[lang]}
@@ -182,7 +184,11 @@ function SeriesShowcaseCard({
         {/* All Instagram Post Links for this Event/Series */}
         {series.instagramPosts && series.instagramPosts.length > 0 && (
           <div className="pt-3 border-t border-[#121110]/12 dark:border-white/12 space-y-2">
-            <p className="text-[11px] font-mono uppercase tracking-wider opacity-70 flex items-center gap-1.5">
+            <p
+              className={`text-[11px] font-medium opacity-70 flex items-center gap-1.5 ${
+                lang === "en" ? "uppercase tracking-wider" : ""
+              }`}
+            >
               <Instagram className="w-3.5 h-3.5 text-[#d94e28] dark:text-[#e85d35]" />
               <span>
                 {lang === "en"
@@ -311,7 +317,7 @@ export function GallerySection({ onOpenLightbox }: GallerySectionProps) {
                     <p className="text-xs font-semibold truncate">
                       {frame.title[lang]}
                     </p>
-                    <p className="text-[10px] font-mono opacity-65 truncate mt-0.5">
+                    <p dir="ltr" className="text-[10px] font-medium opacity-65 truncate mt-0.5 rtl:text-right">
                       {frame.exif}
                     </p>
                   </div>

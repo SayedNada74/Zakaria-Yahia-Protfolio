@@ -41,6 +41,8 @@ const config: Config = {
         ],
         mono: [
           "JetBrains Mono",
+          "Space Grotesk",
+          "Alexandria",
           "ui-monospace",
           "SFMono-Regular",
           "monospace",

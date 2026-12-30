@@ -60,8 +60,8 @@ export function MilestonesSection() {
                       <Icon className="w-4 h-4" />
                     </span>
 
-                    <div className="flex items-center gap-2 text-[11px] font-mono opacity-75">
-                      <span className="text-[#d94e28] dark:text-[#e85d35] font-bold">
+                    <div className="flex items-center gap-2 text-[11px] font-medium opacity-75">
+                      <span className="font-mono text-[#d94e28] dark:text-[#e85d35] font-bold">
                         {item.index}
                       </span>
                       <span>·</span>
@@ -70,7 +70,11 @@ export function MilestonesSection() {
                   </div>
 
                   <div className="space-y-1">
-                    <span className="text-[11px] font-mono uppercase tracking-wider opacity-65">
+                    <span
+                      className={`block text-[11px] font-medium opacity-65 ${
+                        lang === "en" ? "uppercase tracking-wider" : ""
+                      }`}
+                    >
                       {item.category[lang]}
                     </span>
                     <h3 className="text-base sm:text-lg font-bold leading-snug">

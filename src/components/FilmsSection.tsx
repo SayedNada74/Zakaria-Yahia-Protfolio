@@ -79,7 +79,7 @@ function FilmPlayerCard({ film }: { film: ShortFilm }) {
               <span className="w-16 h-16 rounded-xl bg-[#e85d35] text-white border border-white/30 flex items-center justify-center group-hover:scale-110 transition-transform shadow-2xl">
                 <Play className="w-6 h-6 fill-current ms-0.5" />
               </span>
-              <span className="px-3.5 py-1 rounded-md bg-black/80 text-white text-[11px] font-mono border border-white/20">
+              <span className="px-3.5 py-1 rounded-md bg-black/80 text-white text-[11px] font-semibold border border-white/20">
                 {lang === "en" ? "PLAY FILM" : "تشغيل الفيلم"} ({film.duration})
               </span>
             </button>
@@ -114,7 +114,7 @@ function FilmPlayerCard({ film }: { film: ShortFilm }) {
 
       <div className="p-5 sm:p-6 space-y-3 flex-1 flex flex-col justify-between text-[#121110] dark:text-[#f2efe9]">
         <div className="space-y-2">
-          <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-mono opacity-65">
+          <div className="flex flex-wrap items-center justify-between gap-2 text-[11px] font-medium opacity-65">
             <span>{film.subtitle[lang]}</span>
             <span>{film.location[lang]}</span>
           </div>
@@ -130,7 +130,7 @@ function FilmPlayerCard({ film }: { film: ShortFilm }) {
           </p>
         </div>
 
-        <div className="pt-3 border-t border-[#121110]/10 dark:border-white/10 flex items-center justify-between text-xs font-mono text-[#d94e28] dark:text-[#e85d35]">
+        <div className="pt-3 border-t border-[#121110]/10 dark:border-white/10 flex items-center justify-between text-xs font-semibold text-[#d94e28] dark:text-[#e85d35]">
           <span>{film.role[lang]}</span>
           <span>{film.year}</span>
         </div>
@@ -169,14 +169,18 @@ export function FilmsSection() {
               <Tv className="w-5 h-5" />
             </span>
             <div>
-              <span className="block text-[10px] font-mono uppercase tracking-wider opacity-65">
+              <span
+                className={`block text-[10px] font-medium opacity-65 ${
+                  lang === "en" ? "uppercase tracking-wider" : ""
+                }`}
+              >
                 {lang === "en" ? "Press Videography" : "التصوير الصحفي"}
               </span>
               <span className="text-sm font-bold flex items-center gap-1">
                 <span>
                   {lang === "en"
-                    ? "Tahya Misr TV · Video Cameraman"
-                    : "مصور فيديو مع تليفزيون تحيا مصر"}
+                    ? "Tahya Misr Website · Video Cameraman"
+                    : "مصور فيديو مع موقع تحيا مصر"}
                 </span>
                 <ArrowUpRight className="w-4 h-4 text-[#e85d35] group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-transform" />
               </span>

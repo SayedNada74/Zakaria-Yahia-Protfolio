@@ -67,7 +67,7 @@ export const PROFILE = {
   tiktokHandle: "@ziko744",
   tiktokUrl: "https://www.tiktok.com/@ziko744?_t=8szgc9se8gr&_r=1",
   instagramUrl: "https://www.instagram.com/_zakaria_yahia_ph?avpt=cmpvN3E3N29oMng3",
-  tahyaMisrUrl: "https://www.facebook.com/share/1HEyyrLFxZ/",
+  tahyaMisrUrl: "https://www.facebook.com/share/1E3ZQL5iRu/?mibextid=wwXIfr",
   heroImage: "/media/hero-zakaria.avif",
   heroWidth: 400,
   heroHeight: 400,
@@ -80,8 +80,8 @@ export const PROFILE = {
     ar: "مصور موبايل · تصوير شارع وإيفنتات · مصور فيديو صحفي",
   },
   bio: {
-    en: "Egyptian mobile photographer and freelance visual creator documenting street life, events, and flagship smartphone camera tests for OPPO, vivo & realme — currently filming video reports with Tahya Misr TV.",
-    ar: "زكريا يحيى — مصور موبايل وفريلانسر مصري. بصوّر الشارع المصري والإيفنتات وشغل العملاء، وشاركت في تجارب كاميرات موبايلات مع OPPO و vivo و realme، وحالياً شغال مصور فيديو مع تليفزيون تحيا مصر.",
+    en: "Egyptian mobile photographer and freelance visual creator documenting street life, events, and flagship smartphone camera tests for OPPO, vivo & realme — currently filming video reports with Tahya Misr Website.",
+    ar: "زكريا يحيى — مصور موبايل وفريلانسر مصري. بصوّر الشارع المصري والإيفنتات وشغل العملاء، وشاركت في تجارب كاميرات موبايلات مع OPPO و vivo و realme، وحالياً شغال مصور فيديو مع موقع تحيا مصر.",
   },
 };
 
@@ -92,7 +92,7 @@ export const PARTNERS_MARQUEE = [
   "PHLOG × TRADELINE",
   "VIVO V70 FE",
   "REALME 14 PRO+ 5G",
-  "TAHYA MISR TV",
+  "TAHYA MISR WEBSITE",
   "IBDAA FESTIVAL",
   "ROUH MASREYA",
 ];
@@ -517,21 +517,21 @@ export const MILESTONES: Milestone[] = [
     year: "حالياً · Current",
     category: { en: "Press Video", ar: "تصوير صحفي" },
     title: {
-      en: "Tahya Misr TV — Video Cameraman",
-      ar: "مصور فيديو مع تليفزيون تحيا مصر",
+      en: "Tahya Misr Website — Video Cameraman",
+      ar: "مصور فيديو مع موقع تحيا مصر",
     },
     subtitle: {
       en: "Field Reports & Live Event Video",
       ar: "تصوير فيديوهات وتقارير ميدانية",
     },
     detail: {
-      en: "Filming press video coverage and street reports on location for Tahya Misr TV.",
-      ar: "نزل شغل كمصور فيديوهات مع منصة وتليفزيون تحيا مصر لتغطية الأحداث والتقارير الميدانية.",
+      en: "Filming press video coverage and street reports on location for Tahya Misr Website.",
+      ar: "نزل شغل كمصور فيديوهات مع موقع تحيا مصر لتغطية الأحداث والتقارير الميدانية.",
     },
     links: [
       {
-        label: { en: "Tahya Misr TV Page", ar: "صفحة تليفزيون تحيا مصر" },
-        url: "https://www.facebook.com/share/1HEyyrLFxZ/",
+        label: { en: "Tahya Misr Website Page", ar: "صفحة موقع تحيا مصر" },
+        url: "https://www.facebook.com/share/1E3ZQL5iRu/?mibextid=wwXIfr",
       },
     ],
   },

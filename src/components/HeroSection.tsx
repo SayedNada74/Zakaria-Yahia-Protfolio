@@ -99,8 +99,8 @@ export function HeroSection({ onSelectFrame }: HeroSectionProps) {
     {
       icon: Tv,
       title: {
-        en: "Tahya Misr TV",
-        ar: "تليفزيون تحيا مصر",
+        en: "Tahya Misr Website",
+        ar: "موقع تحيا مصر",
       },
       sub: {
         en: "Field Video Cameraman",
@@ -113,7 +113,11 @@ export function HeroSection({ onSelectFrame }: HeroSectionProps) {
     <section id="top" className="relative hero-grid-bg overflow-hidden">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 pt-5 pb-8 md:pt-8 md:pb-12">
         {/* Top Viewfinder Status Line */}
-        <div className="flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#121110]/15 dark:border-white/15 text-[11px] font-mono uppercase tracking-widest">
+        <div
+          className={`flex flex-wrap items-center justify-between gap-3 pb-4 border-b border-[#121110]/15 dark:border-white/15 text-[11px] font-medium ${
+            lang === "en" ? "uppercase tracking-widest" : ""
+          }`}
+        >
           <div className="flex items-center gap-2.5">
             <span className="w-2 h-2 rounded-full bg-[#d94e28] dark:bg-[#e85d35]" />
             <span>
@@ -136,7 +140,11 @@ export function HeroSection({ onSelectFrame }: HeroSectionProps) {
             transition={{ duration: 0.5, ease: [0.22, 1, 0.36, 1] }}
             className="lg:col-span-6 space-y-5 lg:pt-2"
           >
-            <div className="inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#e8e2d7] text-[#121110] border border-[#121110]/15 dark:bg-[#e85d35] dark:text-white dark:border-transparent text-[11px] font-mono tracking-wider uppercase">
+            <div
+              className={`inline-flex items-center gap-2 px-3 py-1 rounded-md bg-[#e8e2d7] text-[#121110] border border-[#121110]/15 dark:bg-[#e85d35] dark:text-white dark:border-transparent text-[11px] font-medium ${
+                lang === "en" ? "tracking-wider uppercase" : ""
+              }`}
+            >
               <span>{PROFILE.roleTag[lang]}</span>
             </div>
 
@@ -255,7 +263,7 @@ export function HeroSection({ onSelectFrame }: HeroSectionProps) {
                     <p className="text-sm font-bold text-white">
                       {currentSlide.title[lang]}
                     </p>
-                    <p className="text-[11px] font-mono text-white/75">
+                    <p className="text-[11px] font-medium text-white/80">
                       {currentSlide.sub[lang]}
                     </p>
                   </div>
@@ -263,7 +271,7 @@ export function HeroSection({ onSelectFrame }: HeroSectionProps) {
                     <button
                       type="button"
                       onClick={() => onSelectFrame(currentSlide.frameId!)}
-                      className="h-8 px-3 rounded-md bg-[#d94e28] hover:bg-white hover:text-[#121110] text-white text-[11px] font-mono font-bold inline-flex items-center gap-1.5 transition-colors cursor-pointer shrink-0"
+                      className="h-8 px-3 rounded-md bg-[#d94e28] hover:bg-white hover:text-[#121110] text-white text-[11px] font-bold inline-flex items-center gap-1.5 transition-colors cursor-pointer shrink-0"
                     >
                       <Maximize2 className="w-3 h-3" />
                       <span>{lang === "en" ? "Inspect" : "تكبير"}</span>
