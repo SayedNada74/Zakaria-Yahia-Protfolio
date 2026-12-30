@@ -1,0 +1,14 @@
+node_modules/
+.next/
+.next-prod/
+.vercel/
+out/
+.DS_Store
+*.tsbuildinfo
+next-env.d.ts
+.env*.local
+
+# Raw source assets & design reference docs (served assets live in public/media/)
+Content/
+Hero.avif
+تظبيط الويبسايت كديزاين والوان وهوية/
