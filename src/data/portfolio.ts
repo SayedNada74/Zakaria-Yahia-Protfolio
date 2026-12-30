@@ -417,22 +417,22 @@ export const SHORT_FILMS: ShortFilm[] = [
     number: "REEL 01",
     src: "/media/films/rashid-city-film.mp4",
     aspect: "landscape",
-    duration: "0:51",
+    duration: "3:24",
     title: {
-      en: "Rashid — Morning on the Boats",
-      ar: "فيلم قصير: مدينة رشيد ومراكب الصيد",
+      en: "Rashid, The Valiant City — Short Film",
+      ar: "فيلم قصير: رشيد المدينة الباسلة",
     },
     subtitle: {
       en: "Short Documentary (16:9)",
       ar: "فيلم قصير تسجيلي (16:9)",
     },
     description: {
-      en: "51 seconds filmed aboard Rashid's fishing boats at sunrise — deck life, sorting nets, and the Nile harbor.",
-      ar: "51 ثانية من قلب مراكب الصيد في رشيد وقت الشروق، بين حركة الصيادين والشباك والميناء.",
+      en: "A 3.5-minute documentary through the voices of Rashid's people: fishermen on the Nile and at the fish auction, boat-repair workshops, a 60-year palm-crate craftsman, and neighbors at the Nile café sharing stories of livelihood and home.",
+      ar: "3 دقائق ونصف من قلب مدينة رشيد على لسان أهلها: الصيادين وحلقة ومزاد السمك على النيل، ورش صيانة المراكب، صانع أقفاص الجريد من 60 سنة، وصحبة القهوة وهم بيحكوا عن تعب البحر وبركة الرزق وأطيب بلد.",
     },
     location: {
-      en: "Rashid Port, Egypt",
-      ar: "ميناء رشيد",
+      en: "Rashid City, Egypt",
+      ar: "مدينة رشيد",
     },
     role: {
       en: "Shot & Edited by Zakaria Yahia",
