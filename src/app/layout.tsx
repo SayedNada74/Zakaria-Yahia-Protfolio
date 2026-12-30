@@ -1,32 +1,64 @@
 import type { Metadata } from "next";
 import { cookies } from "next/headers";
+import {
+  Alexandria,
+  El_Messiri,
+  Instrument_Serif,
+  JetBrains_Mono,
+  Space_Grotesk,
+  Syne,
+} from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
-import "@fontsource/syne/400.css";
-import "@fontsource/syne/500.css";
-import "@fontsource/syne/600.css";
-import "@fontsource/syne/700.css";
-import "@fontsource/syne/800.css";
-import "@fontsource/space-grotesk/400.css";
-import "@fontsource/space-grotesk/500.css";
-import "@fontsource/space-grotesk/600.css";
-import "@fontsource/space-grotesk/700.css";
-import "@fontsource/alexandria/300.css";
-import "@fontsource/alexandria/400.css";
-import "@fontsource/alexandria/500.css";
-import "@fontsource/alexandria/600.css";
-import "@fontsource/alexandria/700.css";
-import "@fontsource/alexandria/800.css";
-import "@fontsource/el-messiri/500.css";
-import "@fontsource/el-messiri/600.css";
-import "@fontsource/el-messiri/700.css";
-import "@fontsource/instrument-serif/400.css";
-import "@fontsource/instrument-serif/400-italic.css";
-import "@fontsource/jetbrains-mono/400.css";
-import "@fontsource/jetbrains-mono/500.css";
-import "@fontsource/jetbrains-mono/600.css";
 import "./globals.css";
 import { AppProvider, Lang, Theme } from "@/components/AppContext";
 import { ALL_FRAMES, PROFILE } from "@/data/portfolio";
+
+const syne = Syne({
+  subsets: ["latin"],
+  variable: "--font-syne",
+  display: "swap",
+});
+
+const spaceGrotesk = Space_Grotesk({
+  subsets: ["latin"],
+  variable: "--font-space-grotesk",
+  display: "swap",
+});
+
+const alexandria = Alexandria({
+  subsets: ["arabic", "latin"],
+  variable: "--font-alexandria",
+  display: "swap",
+});
+
+const elMessiri = El_Messiri({
+  subsets: ["arabic", "latin"],
+  variable: "--font-el-messiri",
+  display: "swap",
+});
+
+const instrumentSerif = Instrument_Serif({
+  subsets: ["latin"],
+  weight: "400",
+  style: ["normal", "italic"],
+  variable: "--font-instrument-serif",
+  display: "swap",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-jetbrains-mono",
+  display: "swap",
+});
+
+const fontVariables = [
+  syne.variable,
+  spaceGrotesk.variable,
+  alexandria.variable,
+  elMessiri.variable,
+  instrumentSerif.variable,
+  jetbrainsMono.variable,
+].join(" ");
 
 const siteUrl =
   process.env.NEXT_PUBLIC_SITE_URL ||
@@ -136,7 +168,7 @@ export default async function RootLayout({
     <html
       lang={initialLang}
       dir={initialLang === "ar" ? "rtl" : "ltr"}
-      className={initialTheme === "dark" ? "dark" : ""}
+      className={`${fontVariables}${initialTheme === "dark" ? " dark" : ""}`}
       suppressHydrationWarning
     >
       <head>

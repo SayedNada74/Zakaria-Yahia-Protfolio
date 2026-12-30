@@ -82,7 +82,9 @@ export function Navbar({ onOpenContact }: { onOpenContact: () => void }) {
             aria-label={lang === "en" ? "Switch to Arabic" : "Switch to English"}
           >
             <Languages className="w-3.5 h-3.5 text-[#d94e28] dark:text-[#e85d35]" />
-            <span>{lang === "en" ? "عربي" : "EN"}</span>
+            <span className={lang === "en" ? "font-arabic tracking-normal" : ""}>
+              {lang === "en" ? "عربي" : "EN"}
+            </span>
           </button>
 
           <button
